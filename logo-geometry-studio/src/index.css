@@ -1,0 +1,48 @@
+:root {
+  font-family: 'IBM Plex Sans', 'Microsoft YaHei', sans-serif;
+  color: #181b20;
+  background: #e8ebf0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --graphite: #181b20;
+  --muted: #596475;
+  --paper: #ffffff;
+  --chrome: #f3f5f7;
+  --line: #d7dce4;
+  --line-dark: #bcc3ce;
+  --cobalt: #2556d9;
+  --cobalt-soft: #e6edff;
+  --signal: #e45732;
+  --signal-soft: #fff0ea;
+  --pass: #16836e;
+  --pass-soft: #e6f5f0;
+  letter-spacing: 0;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { width: 100%; height: 100%; }
+body { margin: 0; min-width: 320px; overflow: hidden; }
+button, input, select { font: inherit; letter-spacing: 0; }
+button { color: inherit; }
+button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--cobalt);
+  outline-offset: 2px;
+}
+button:disabled { opacity: 0.32; cursor: not-allowed; }
+code, output { font-family: 'IBM Plex Mono', Consolas, monospace; }
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
